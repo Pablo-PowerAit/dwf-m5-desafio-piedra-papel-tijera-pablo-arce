@@ -127,7 +127,7 @@
       </button>
 
     </div>
-  `;let i=e.querySelector(`.play-again`),a=e.querySelector(`.reset-score`);i?.addEventListener(`click`,()=>{w(`/play`),window.dispatchEvent(new Event(`popstate`))}),a?.addEventListener(`click`,()=>{y(),w(`/`),window.dispatchEvent(new Event(`popstate`))})}var S=`http://localhost:3001/api`;function C(e){let t=localStorage.getItem(`roomId`),n=localStorage.getItem(`playerId`);if(!t||!n){w(`/`);return}e.innerHTML=`
+  `;let i=e.querySelector(`.play-again`),a=e.querySelector(`.reset-score`);i?.addEventListener(`click`,()=>{w(`/play`),window.dispatchEvent(new Event(`popstate`))}),a?.addEventListener(`click`,()=>{y(),w(`/`),window.dispatchEvent(new Event(`popstate`))})}var S=`https://dwf-m5-desafio-piedra-papel-tijera-pablo-arce-production.up.railway.app/api`;function C(e){let t=localStorage.getItem(`roomId`),n=localStorage.getItem(`playerId`);if(!t||!n){w(`/`);return}e.innerHTML=`
     <main class="lobby-page">
       <header class="lobby-header">
         <p class="lobby-eyebrow">PIEDRA, PAPEL O TIJERA</p>
